@@ -1,41 +1,38 @@
-# Dominion Empire — Creative Ad Studio
+# Dominion Empire — 90-Day Training Portal
 
-A responsive, single-page agency website for Dominion Empire. Built with plain HTML, CSS and JavaScript so it can be hosted as a static GitHub Pages site without a build step.
+A responsive training workspace for the Daily Creative Strategist Training Programme. Built with plain HTML, CSS and JavaScript.
 
-## What's included
+## Current experience
 
-- Responsive agency landing page for mobile and desktop
-- UGC video ads, AI video ads, social media creatives, and ad concept/editing services
-- Portfolio-style creative direction examples, clearly labelled as spec concepts
-- Studio introduction and four-step creative process
-- Enquiry form that prepares a WhatsApp message
-- Mobile navigation, accessible labels, reduced-motion support, and basic social sharing metadata
+- Green, responsive dashboard and programme overview.
+- Monday–Friday training rhythm with Saturday weekly assessment and Sunday rest.
+- Daily activity workspaces for reading comprehension, verbal and logical reasoning, critical thinking, marketing comprehension, creative strategy education, practical application, self-correction and reflection.
+- Copyable trainer prompts that the learner can paste into ChatGPT to receive a fresh exercise, submit answers and get coaching.
+- Reading comprehension uses one field for the complete passage plus all questions, and one field for all answers together.
+- Mandatory thinking checklist before saving an activity.
+- Submission archive, progress overview and a reviewer-space preview.
 
-## Before publishing
+## Run locally
 
-1. Open `script.js`.
-2. Find `const WHATSAPP_NUMBER = "";`.
-3. Add your WhatsApp number in international format using digits only. For Nigeria, use `234` followed by the number without the first zero. Example format: `2348012345678`.
-4. Save and commit the change.
+Open `index.html` in a modern browser. No build step is required.
 
-The contact form will explain that the number is not configured until you add it. No email address, client testimonials, campaign results, or social handles have been invented.
+## Important current limitation
 
-## Publish with GitHub Pages
+This is the first frontend implementation. Submissions and reflections are stored in the current browser using localStorage. They are not uploaded to a server, synced across devices, or securely accessible to another person. The Auntie's review page is explicitly a preview, not a secure reviewer portal.
 
-1. Open the repository's **Settings**.
-2. Choose **Pages**.
-3. Under **Build and deployment**, select **Deploy from a branch**.
-4. Choose branch **main** and folder **/(root)**, then save.
-5. Wait for GitHub Pages to publish and provide the website URL.
+Before real use with a reviewer, connect a backend such as Supabase with:
+- authenticated learner and reviewer accounts;
+- row-level security so the reviewer can read only the learner's submitted work;
+- reviewer comments and review status;
+- secure environment configuration and deployment;
+- a protected reviewer invitation or account flow.
 
-## Customize the portfolio
+Do not put service-role keys or other secrets in browser JavaScript.
 
-The three portfolio tiles are illustrative spec-ad concepts, not claims of paid client work. Replace their visual sections in `index.html` with real project images and descriptions as your portfolio grows.
+## Deployment
 
-## Files
+The site can be hosted as a static GitHub Pages frontend after the replacement is approved and merged. A static host alone does not provide private submission storage or reviewer authentication.
 
-- `index.html` — page structure and copy
-- `styles.css` — visual design and responsive layouts
-- `script.js` — mobile navigation, year, and WhatsApp enquiry form
+## Programme principles
 
-No connection to or dependency on the IQ Option trading scanner.
+Accuracy before speed. Understanding before execution. Evidence before conclusions. Independent thinking before AI. Correction before repetition. Application before consumption. Progress before perfection.
