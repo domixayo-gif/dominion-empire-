@@ -14,11 +14,14 @@ A responsive training workspace for the Daily Creative Strategist Training Progr
 
 ## Run locally
 
-Open `index.html` in a modern browser. No build step is required.
+Extract the whole ZIP first, then open `index.html` in Chrome, Edge or Safari. Do not open it from inside the ZIP. No build step is required. Run `node tests/syntax-check.js` before publishing any change.
 
-## Important current limitation
+## Saving, backup and limits
 
-This is the first frontend implementation. Submissions and reflections are stored in the current browser using localStorage. They are not uploaded to a server, synced across devices, or securely accessible to another person. The Auntie's review page is explicitly a preview, not a secure reviewer portal.
+- Typed work is kept as a draft automatically; saved activities, the journal and assessments are stored with localStorage.
+- Storage belongs to one browser at one address. The published website, an extracted copy on a computer and a phone each have separate records. Nothing syncs.
+- Use **My submissions → Download backup** daily, and **Restore from backup** to move work. Restoring adds to existing work and removes nothing.
+- There is no server, account or reviewer login. The Auntie's review page is a local preview; the daily report is shared as text.
 
 Before real use with a reviewer, connect a backend such as Supabase with:
 - authenticated learner and reviewer accounts;
