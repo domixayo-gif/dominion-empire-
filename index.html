@@ -54,9 +54,17 @@
   <div class="work-layout"><div class="card"><div class="eyebrow" style="margin-bottom:12px">SESSION ACTIVITIES</div><div class="module-list" id="moduleList"></div></div><div class="card module-panel" id="modulePanel"></div></div>
 </section>
 <section class="page" id="submissions">
-  <div class="section-head" style="margin-top:0"><div><div class="eyebrow">YOUR WORK ARCHIVE</div><h3 style="margin-top:7px">My submissions</h3><p>Assignments saved on this device.</p></div></div>
+  <div class="section-head" style="margin-top:0"><div><div class="eyebrow">YOUR WORK ARCHIVE</div><h3 style="margin-top:7px">My submissions</h3><p>Your private archive stays on this device.</p></div></div>
+  <div class="card" style="margin-bottom:15px">
+    <div class="eyebrow">SHARE A DAILY REPORT</div><h3 style="font:750 17px Manrope;margin:8px 0">Prepare Auntie's report</h3>
+    <p class="hint">Choose a date to create a report containing only that day's activities, questions or exercises, and your answers. It does not reveal your dashboard, progress, journal, or other website details.</p>
+    <label class="field-label" for="reportDate">Training date</label>
+    <select id="reportDate" style="width:100%;background:#071b13;border:1px solid #315540;border-radius:11px;color:var(--text);padding:12px;font:inherit"></select>
+    <div class="form-actions"><button class="btn btn-ghost" onclick="previewAuntieReport()">Preview report</button><button class="btn btn-primary" onclick="shareAuntieReport()">Share with Auntie ↗</button></div>
+    <div id="reportPreview" class="prompt-box" style="display:none;margin-top:15px;white-space:pre-wrap;line-height:1.65;font-size:12px"></div>
+    <p class="notice">Sharing sends only the report text through your device's share menu (for example, WhatsApp). No public reviewer link is created, and Auntie cannot open or browse your website.</p>
+  </div>
   <div class="saved-list" id="submissionList"></div>
-  <p class="notice">Important: this first version saves drafts and submissions in this browser only. Secure online storage and auntie access across devices need the private database connection before launch.</p>
 </section>
 <section class="page" id="progress">
   <div class="section-head" style="margin-top:0"><div><div class="eyebrow">MEASURE YOUR DEVELOPMENT</div><h3 style="margin-top:7px">Progress & feedback</h3><p>Consistency matters. Honest correction is how you improve.</p></div></div>
